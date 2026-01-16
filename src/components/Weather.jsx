@@ -56,7 +56,7 @@ const Weather = () => {
         >
             <div className="flex min-h-screen flex-col md:flex-row">
                 {/* Left*/}
-                <div className="flex-2 flex flex-col p-10 justify-between">
+                <div className="flex flex-col p-10 justify-between">
                     <div className="text-right text-white">
                         <h3 className="text-2xl font-medium">{forecast.location.name} - {forecast.location.country}</h3>
                         <h1 className="text-[40px] font-bold">{forecast.current.condition.text}</h1>
